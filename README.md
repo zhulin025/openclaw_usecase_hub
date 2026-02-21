@@ -98,18 +98,18 @@ OpenClaw 是一个开源的 AI 代理框架，允许你：
 | 26 | [医疗邮件转播客](./usecases/26-medical-email-to-podcast.md) | 将医疗邮件转换为播客格式 | ⭐⭐ |
 | 27 | [奥运会每日简报](./usecases/27-olympics-daily-briefing.md) | 生成奥运会赛事每日摘要 | ⭐⭐ |
 | 28 | [天气早间报告](./usecases/28-weather-morning-report.md) | 生成语音天气报告 | ⭐ |
-| 29 | [邮件转播客技能](./usecases/29-email-to-podcast-skill.md) | 通用邮件转播客技能 | ⭐⭐ |
-| 30 | [每日自我提升定时任务](./usecases/30-daily-self-improvement-cron.md) | 每日生成自我提升建议 | ⭐ |
-| 31 | [早间摘要生成器](./usecases/31-morning-digest-generator.md) | 生成每日早间综合摘要 | ⭐ |
-| 32 | [加密 fortune cookie](./usecases/32-crypto-fortune-cookie.md) | 生成每日加密市场洞察 | ⭐⭐ |
+| 29 | [第二大脑](./usecases/29-second-brain.md) | 通过消息记录想法、笔记和灵感 | ⭐ |
+| 30 | [每日目标任务生成器](./usecases/30-daily-goal-task-generator.md) | 将长期目标转化为每日可执行任务 | ⭐ |
+| 31 | [Mission Control 个人控制中心](./usecases/31-mission-control-dashboard.md) | 构建个人应用套件整合多种功能 | ⭐⭐⭐ |
+| 32 | [收件箱分类与跟进](./usecases/32-inbox-triage-followup.md) | 自动分类邮件、起草回复、总结线程 | ⭐⭐ |
 | 33 | [PDF 转摘要转换器](./usecases/33-pdf-to-summary-converter.md) | 将 PDF 文档转换为摘要 | ⭐⭐ |
-| 34 | [视频转文字转录器](./usecases/34-video-to-text-transcriber.md) | 自动转录视频内容 | ⭐⭐ |
-| 35 | [文章转社交媒体帖子](./usecases/35-article-to-social-post.md) | 将文章转换为社交媒体内容 | ⭐⭐ |
+| 34 | [运营财务工作流](./usecases/34-ops-finance-workflow.md) | 自动化运营和财务流程 | ⭐⭐ |
+| 35 | [轻量级 CRM 更新](./usecases/35-lightweight-crm-updates.md) | 通话或邮件后自动提取 CRM 关键字段 | ⭐⭐ |
 | 36 | [代码转文档生成器](./usecases/36-code-to-documentation.md) | 从代码自动生成文档 | ⭐⭐⭐ |
-| 37 | [数据可视化报告](./usecases/37-data-visualization-report.md) | 将数据转换为可视化报告 | ⭐⭐⭐ |
-| 38 | [多语言内容翻译器](./usecases/38-multilingual-content-translator.md) | 自动翻译多语言内容 | ⭐⭐ |
-| 39 | [语音转任务提取器](./usecases/39-voice-to-task-extractor.md) | 从语音中提取任务项 | ⭐⭐ |
-| 40 | [长文精简摘要器](./usecases/40-long-form-summarizer.md) | 将长篇文章精简为摘要 | ⭐⭐ |
+| 37 | [语音笔记转日记](./usecases/37-voice-notes-to-journal.md) | 将语音笔记转换为每日日记条目 | ⭐ |
+| 38 | [包裹跟踪自动化](./usecases/38-package-tracking.md) | 自动查询和跟踪包裹状态 | ⭐ |
+| 39 | [每日自我提升定时任务](./usecases/39-daily-self-improvement-cron.md) | 每日生成个性化自我提升建议 | ⭐ |
+| 40 | [YouTube 分析数据拉取](./usecases/40-youtube-analytics-pull.md) | 每日自动拉取 YouTube 分析数据 | ⭐⭐ |
 
 ---
 
@@ -122,12 +122,18 @@ OpenClaw 是一个开源的 AI 代理框架，允许你：
 | 43 | [V4 LP 自动复利](./usecases/43-v4-lp-auto-compounding.md) | 自动执行流动性挖矿复利 | ⭐⭐⭐ |
 | 44 | [7 个子代理夜间并行](./usecases/44-7-sub-agent-night-parallel.md) | 夜间并行运行多个子代理 | ⭐⭐⭐ |
 | 45 | [凌晨 5 点基础设施健康检查](./usecases/45-5am-infrastructure-health-check.md) | 定时检查基础设施健康 | ⭐⭐⭐ |
+| 46 | [Markdown 健康检查](./usecases/46-markdown-health-check.md) | 每日检查 Markdown 文件格式 | ⭐ |
 | 46 | [夜间 WhatsApp 恢复](./usecases/46-night-whatsapp-revival.md) | 夜间自动回复 WhatsApp 消息 | ⭐⭐ |
 | 47 | [比特币铭文](./usecases/47-bitcoin-inscription.md) | 自动化比特币铭文操作 | ⭐⭐⭐ |
+| 47 | [AI 成本追踪](./usecases/47-cost-tracking.md) | 追踪 OpenClaw 和 AI 服务成本 | ⭐⭐ |
+| 48 | [会议准备交付](./usecases/48-meeting-prep-delivery.md) | 每天早上生成会议准备简报 | ⭐⭐ |
 | 48 | [Polymarket 扫描器](./usecases/48-polymarket-scanner.md) | 监控 Polymarket 预测市场 | ⭐⭐ |
 | 49 | [GitHub 过期 Issue 清理](./usecases/49-github-stale-issue-cleanup.md) | 自动清理过期 Issue | ⭐⭐ |
+| 49 | [投资者交易流处理](./usecases/49-investor-deal-flow.md) | 自动化处理入站交易流 | ⭐⭐⭐ |
 | 50 | [夜间文档修复器](./usecases/50-night-documentation-fixer.md) | 夜间自动修复文档问题 | ⭐⭐ |
+| 50 | [投资组合监控](./usecases/50-portfolio-monitoring.md) | 自动监控被投公司关键指标 | ⭐⭐⭐ |
 | 51 | [日志异常检测](./usecases/51-log-anomaly-detection.md) | 检测日志中的异常模式 | ⭐⭐⭐ |
+| 52 | [LP 沟通管理](./usecases/52-lp-communications.md) | 自动化 LP 沟通 | ⭐⭐ |
 | 52 | [RSS 新闻聚合器](./usecases/52-rss-news-aggregator.md) | 聚合 RSS 源并生成报告 | ⭐⭐ |
 | 53 | [链上钱包监控器](./usecases/53-chain-wallet-monitor.md) | 监控区块链钱包活动 | ⭐⭐⭐ |
 | 54 | [客户信号扫描器](./usecases/54-customer-signal-scanner.md) | 扫描客户行为信号 | ⭐⭐ |

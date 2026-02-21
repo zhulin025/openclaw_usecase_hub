@@ -224,14 +224,6 @@ OpenClaw 的强大之处在于其丰富的技能生态系统。以下是一些�
 
 ---
 
-## 社区
-
-- 💬 [Discord 社区](https://discord.gg/openclaw)
-- 🐦 [Twitter/X](https://twitter.com/openclaw)
-- 📧 [邮件列表](mailto:community@openclaw.io)
-
----
-
 ## 许可证
 
 本项目采用 [MIT 许可证](./LICENSE) 开源。
